@@ -1,0 +1,23 @@
+{
+  "name": "agentbridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-device agent bridging platform — connect your AI coding agents to your phone",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stnjumu/AgentBridge.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev:daemon": "pnpm --filter @agentbridge/daemon dev",
+    "dev:server": "pnpm --filter @agentbridge/server dev",
+    "dev:mobile": "pnpm --filter @agentbridge/mobile dev",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r clean"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

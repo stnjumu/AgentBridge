@@ -1,0 +1,25 @@
+{
+  "name": "@agentbridge/server",
+  "version": "0.1.0",
+  "description": "AgentBridge relay server — bridges internal and external networks via HTTP",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "web-push": "^3.6.0",
+    "jsonwebtoken": "^9.0.0"
+  },
+  "devDependencies": {
+    "@agentbridge/core": "workspace:*",
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0",
+    "@types/web-push": "^3.6.0",
+    "@types/jsonwebtoken": "^9.0.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@agentbridge/adapter-cursor",
+  "version": "0.1.0",
+  "description": "AgentBridge adapter for Cursor IDE — MCP tool definitions and .cursorrules template",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {},
+  "devDependencies": {
+    "@agentbridge/core": "workspace:*"
+  }
+}
