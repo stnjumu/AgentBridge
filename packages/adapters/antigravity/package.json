@@ -1,0 +1,15 @@
+{
+  "name": "@agentbridge/adapter-antigravity",
+  "version": "0.1.0",
+  "description": "AgentBridge adapter for Antigravity IDE — MCP tool definitions and Antigravity Skill",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@agentbridge/core": "workspace:*",
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}

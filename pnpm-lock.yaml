@@ -8,6 +8,18 @@ importers:
 
   .: {}
 
+  packages/adapters/antigravity:
+    devDependencies:
+      '@agentbridge/core':
+        specifier: workspace:*
+        version: link:../../core
+      '@types/node':
+        specifier: ^22.0.0
+        version: 22.19.21
+      typescript:
+        specifier: ^5.7.0
+        version: 5.7.3
+
   packages/adapters/cursor:
     devDependencies:
       '@agentbridge/core':
