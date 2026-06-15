@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "agentbridge": {
+      "command": "npx",
+      "args": [
+        "tsx",
+        "c:/project/AgentBridge/packages/daemon/src/index.ts"
+      ],
+      "env": {
+        "AGENTBRIDGE_SERVER_URL": "http://localhost:3100"
+      }
+    }
+  }
+}

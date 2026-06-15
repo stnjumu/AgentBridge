@@ -198,16 +198,19 @@ async function handleRequest(
     // ── Submit Response (mobile → server) ──
     const respondParams = matchRoute(url, '/api/events/:id/respond');
     if (method === 'POST' && respondParams) {
-      const body = (await parseBody(req)) as { response: EventResponse };
+      const body = (await parseBody(req)) as any;
       const eventId = respondParams.id;
+      // Support both { response: EventResponse } (official protocol)
+      // and flat EventResponse (current PWA and Service Worker client implementations)
+      const response = body.response || body;
 
-      const success = store.setEventResponse(eventId, body.response);
+      const success = store.setEventResponse(eventId, response);
       if (!success) {
         sendJson(res, 404, { success: false, error: 'Event not found' });
         return;
       }
 
-      console.log(`[Response] Event ${eventId}: ${body.response.decision ?? body.response.input ?? 'ok'}`);
+      console.log(`[Response] Event ${eventId}: ${response.decision ?? response.input ?? 'ok'}`);
       sendJson(res, 200, { success: true });
       return;
     }
