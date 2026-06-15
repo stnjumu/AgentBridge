@@ -4,6 +4,7 @@
 
 | 文档 | 说明 |
 |:---|:---|
+| [HANDOFF.md](./HANDOFF.md) | ⭐ **项目交接文档** — 当前状态、设计决策、下一步 |
 | [architecture.md](./architecture.md) | 系统架构设计：分层架构、网络拓扑、通信协议、技术选型 |
 | [quickstart.md](./quickstart.md) | 快速开始：从零到运行的完整指南 |
 | [adapters/cursor.md](./adapters/cursor.md) | Cursor IDE 适配指南：MCP 配置 + .cursorrules 模板 |
