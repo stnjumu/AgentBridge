@@ -24,7 +24,15 @@ AgentBridge 通过 MCP (Model Context Protocol) Server 与 Cursor IDE 集成。�
 }
 ```
 
-或编辑全局配置 `~/.cursor/mcp.json` 使所有项目生效。
+> **路径说明**：
+> - **Mac**: `"args": ["tsx", "/Users/you/AgentBridge/packages/daemon/src/index.ts"]`
+> - **Windows**: `"args": ["tsx", "C:/Users/you/AgentBridge/packages/daemon/src/index.ts"]`
+>
+> 全局配置文件位置：
+> - **Mac**: `~/.cursor/mcp.json`
+> - **Windows**: `%USERPROFILE%\.cursor\mcp.json`
+
+或编辑全局配置使所有项目生效。
 
 ### 2. 添加 .cursorrules
 
